@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C# Lessons\\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\\Task3\\Task3_Students\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E8F5A926-2C20-4A34-A894-3DA0CFB5ED62}|Task3_Students.csproj|d:\\c# lessons\\new_homework!!!!!!!!!!!!!!!!!!!\\task3\\task3_students\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8F5A926-2C20-4A34-A894-3DA0CFB5ED62}|Task3_Students.csproj|solutionrelative:person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8F5A926-2C20-4A34-A894-3DA0CFB5ED62}|Task3_Students.csproj|d:\\c# lessons\\new_homework!!!!!!!!!!!!!!!!!!!\\task3\\task3_students\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8F5A926-2C20-4A34-A894-3DA0CFB5ED62}|Task3_Students.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8F5A926-2C20-4A34-A894-3DA0CFB5ED62}|Task3_Students.csproj|d:\\c# lessons\\new_homework!!!!!!!!!!!!!!!!!!!\\task3\\task3_students\\studentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8F5A926-2C20-4A34-A894-3DA0CFB5ED62}|Task3_Students.csproj|solutionrelative:studentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8F5A926-2C20-4A34-A894-3DA0CFB5ED62}|Task3_Students.csproj|d:\\c# lessons\\new_homework!!!!!!!!!!!!!!!!!!!\\task3\\task3_students\\istudentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8F5A926-2C20-4A34-A894-3DA0CFB5ED62}|Task3_Students.csproj|solutionrelative:istudentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8F5A926-2C20-4A34-A894-3DA0CFB5ED62}|Task3_Students.csproj|d:\\c# lessons\\new_homework!!!!!!!!!!!!!!!!!!!\\task3\\task3_students\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8F5A926-2C20-4A34-A894-3DA0CFB5ED62}|Task3_Students.csproj|solutionrelative:student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E63B5310-0552-48DE-A35B-B0825B5DD284}|..\\StudentsTests\\StudentsTests.csproj|d:\\c# lessons\\new_homework!!!!!!!!!!!!!!!!!!!\\task3\\studentstests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\C# Lessons\\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\\Task3\\StudentsTests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\StudentsTests\\UnitTest1.cs",
+              "ToolTip": "D:\\C# Lessons\\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\\Task3\\StudentsTests\\UnitTest1.cs",
+              "RelativeToolTip": "..\\StudentsTests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T12:45:34.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentManager.cs",
+              "DocumentMoniker": "D:\\C# Lessons\\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\\Task3\\Task3_Students\\StudentManager.cs",
+              "RelativeDocumentMoniker": "StudentManager.cs",
+              "ToolTip": "D:\\C# Lessons\\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\\Task3\\Task3_Students\\StudentManager.cs",
+              "RelativeToolTip": "StudentManager.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA3wBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T08:20:13.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IStudentManager.cs",
+              "DocumentMoniker": "D:\\C# Lessons\\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\\Task3\\Task3_Students\\IStudentManager.cs",
+              "RelativeDocumentMoniker": "IStudentManager.cs",
+              "ToolTip": "D:\\C# Lessons\\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\\Task3\\Task3_Students\\IStudentManager.cs",
+              "RelativeToolTip": "IStudentManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T08:13:48.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\C# Lessons\\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\\Task3\\Task3_Students\\Student.cs",
+              "RelativeDocumentMoniker": "Student.cs",
+              "ToolTip": "D:\\C# Lessons\\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\\Task3\\Task3_Students\\Student.cs",
+              "RelativeToolTip": "Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T22:25:35.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Person.cs",
+              "DocumentMoniker": "D:\\C# Lessons\\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\\Task3\\Task3_Students\\Person.cs",
+              "RelativeDocumentMoniker": "Person.cs",
+              "ToolTip": "D:\\C# Lessons\\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\\Task3\\Task3_Students\\Person.cs*",
+              "RelativeToolTip": "Person.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T22:22:17.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C# Lessons\\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\\Task3\\Task3_Students\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\C# Lessons\\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\\Task3\\Task3_Students\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAAEYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T22:21:43.54Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
